@@ -1,0 +1,153 @@
+{
+  "projectType": "saas",
+  "projectName": "Emdash",
+  "projectDescription": "Open-source Agentic Development Environment for running multiple coding agents in parallel with Git worktree isolation",
+  "theme": "aspen",
+  "primaryColor": "#5462eb",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/providers",
+              "features/tasks",
+              "features/worktrees",
+              "features/multi-chat",
+              "features/file-editor",
+              "features/diff-view"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/linear",
+              "integrations/jira",
+              "integrations/github",
+              "integrations/skills"
+            ]
+          },
+          {
+            "group": "Remote Development",
+            "pages": [
+              "remote/overview",
+              "remote/setup",
+              "remote/authentication",
+              "remote/troubleshooting"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/project-config",
+              "advanced/ci-checks",
+              "advanced/best-of-n",
+              "advanced/tmux-sessions",
+              "advanced/kanban-view"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/telemetry",
+              "resources/faq",
+              "resources/changelog",
+              "resources/roadmap"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Guide",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "developer/architecture",
+              "developer/contributing",
+              "developer/setup"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "developer/architecture/electron",
+              "developer/architecture/process-model",
+              "developer/architecture/ipc",
+              "developer/architecture/database"
+            ]
+          },
+          {
+            "group": "Core Systems",
+            "pages": [
+              "developer/systems/worktree-system",
+              "developer/systems/pty-management",
+              "developer/systems/provider-registry",
+              "developer/systems/skills-system",
+              "developer/systems/ssh-remote"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "developer/services/overview",
+              "developer/services/worktree-service",
+              "developer/services/database-service",
+              "developer/services/github-service",
+              "developer/services/task-lifecycle"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "developer/contributing/guidelines",
+              "developer/contributing/adding-providers",
+              "developer/contributing/testing",
+              "developer/contributing/code-style"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Run multiple coding agents in parallel with Git worktree isolation",
+    "Support for 22+ CLI providers including Claude Code, Codex, Qwen, and more",
+    "Remote development over SSH with secure credential storage",
+    "Multi-chat conversations per task with provider switching",
+    "Integrated file editor with Monaco and diff view",
+    "Linear, Jira, and GitHub Issues integration",
+    "Cross-agent skills system following Agent Skills standard",
+    "Worktree pooling for instant task creation",
+    "Automated PR generation and CI/CD checks",
+    "Local-first SQLite database for privacy"
+  ],
+  "publicApiSurface": [
+    "Electron IPC API (electronAPI)",
+    "WorktreeService",
+    "DatabaseService",
+    "ptyManager",
+    "GitHubService",
+    "SkillsService",
+    "RemotePtyService",
+    "TaskLifecycleService",
+    "Provider Registry (22 CLI agents)",
+    "SSH Connection Management",
+    "Linear Integration API",
+    "Jira Integration API",
+    "GitHub Integration API"
+  ]
+}
